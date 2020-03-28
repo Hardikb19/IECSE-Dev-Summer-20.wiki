@@ -22,7 +22,7 @@ For the first task for making backend using Flask , we will building a simple He
 
 This is the most basic flask application.
 ```
-from flask import Flask #Here we import the flask package into our python application.
+from flask import Flask # Here we import the flask package into our python application.
 
 app = Flask(__name__)
 
