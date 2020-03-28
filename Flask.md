@@ -1,5 +1,3 @@
-## Flask
-
 For the first task for making backend using Flask , we will building a simple Hello-World App in Flask.
 
 [Check it out here.](https://pythonprogramminglanguage.com/flask-hello-world/)
