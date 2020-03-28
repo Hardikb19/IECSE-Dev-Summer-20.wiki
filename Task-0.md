@@ -20,19 +20,19 @@ For the first task for making backend using Flask , we will building a simple He
 
 [Check it out here.](https://pythonprogramminglanguage.com/flask-hello-world/)
 
+This is the most basic flask application.
+```
+from flask import Flask
 
-Explaining the code 
+app = Flask(__name__)
 
-This is a sample Hello-World
-`from flask import Flask` # Here we import the flask package into our python application.
+@app.route('/')
+def index():
+    return 'Hello World from Python Flask!'
 
-`app = Flask(__name__)` #
+app.run(host='0.0.0.0', port=5000)
+```
 
-`@app.route('/hello')`
-`def helloIndex():`
-    `return 'Hello World from Python Flask!'`
-
-`app.run(host='0.0.0.0', port=5000)`
 
 # Import Statements - Here we import the flask package into our python application.
 `from flask import Flask`
