@@ -22,7 +22,7 @@ For the first task for making backend using Flask , we will building a simple He
 
 This is the most basic flask application.
 ```
-from flask import Flask
+from flask import Flask #Here we import the flask package into our python application.
 
 app = Flask(__name__)
 
@@ -33,8 +33,7 @@ def index():
 app.run(host='0.0.0.0', port=5000)
 ```
 
-
-# Import Statements - Here we import the flask package into our python application.
+Import Statements - Here we import the flask package into our python application.
 `from flask import Flask`
 
 # This line defines an instance of flask application.
