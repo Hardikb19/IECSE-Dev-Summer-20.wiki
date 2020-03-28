@@ -19,3 +19,27 @@ Then you should get familiar with[Virtual Environment](https://www.geeksforgeeks
 For the first task for making backend using Flask , we will building a simple Hello-World App in Flask.
 
 [Check it out here.](https://pythonprogramminglanguage.com/flask-hello-world/)
+
+
+Explaining the code 
+
+This is a sample Hello-World
+`from flask import Flask` # Here we import the flask package into our python application.
+
+`app = Flask(__name__)` #
+
+`@app.route('/hello')`
+`def helloIndex():`
+    `return 'Hello World from Python Flask!'`
+
+`app.run(host='0.0.0.0', port=5000)`
+
+# Import Statements - Here we import the flask package into our python application.
+`from flask import Flask`
+
+# This line defines an instance of flask application.
+`app = Flask(__name__)`
+
+
+
+
