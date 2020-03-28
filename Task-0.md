@@ -30,7 +30,7 @@ app = Flask(__name__) # Defines an instance of a flask application.
 def index():
     return 'Hello World from Python Flask!' 
 
-app.run(host='0.0.0.0', port=5000) # Runs the app on localhost at port 5000
+app.run(host='0.0.0.0', port=5000) # Runs the application on localhost at port 5000
 ```
 
 ### Routing 
