@@ -10,4 +10,4 @@ We recommend going through basics of python first
 
 By the end you should know basic stuff like loops , functions , control statements.
 
-Then you should get familiar with[Virtual Environment](https://www.geeksforgeeks.org/python-virtual-environment/)
+Then you should get familiar with [Virtual Environment](https://www.geeksforgeeks.org/python-virtual-environment/)
