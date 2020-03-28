@@ -35,5 +35,13 @@ app.run(host='0.0.0.0', port=5000) # Runs the application on localhost at port 5
 
 ### Routing 
 
+Any web application can have multiple routes. In flask it's basically mapping a given url to a python function.
 
+```python
+@app.route('/hello')
+def helloIndex():
+    return 'Hello World from a different route!'
+```
+
+Here the routes is `('/hello')` and it is mapped to a function that is `def helloIndex():`
 
