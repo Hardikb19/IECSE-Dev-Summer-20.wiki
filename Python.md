@@ -1,5 +1,3 @@
-Welcome to the IECSE-Dev-Summer-20 wiki!
-
 Hey guys!
 Before we can begin with the tasks, there are a few things we would be needing. Here's a list to help you out
 - *Python 3* ( https://www.python.org/ ) with *Flask* dependencies ( http://flask.pocoo.org/ )
