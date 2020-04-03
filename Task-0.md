@@ -12,4 +12,8 @@ By the end you should know basic stuff like loops , functions , control statemen
 
 Then you should get familiar with [Virtual Environment](https://www.geeksforgeeks.org/python-virtual-environment/).
 
-For your task, we want you to make a rock-paper-scissors game where it is the player vs the computer. The computer’s answer will be randomly generated, while the program will ask the user for their input. Take an input of number of games to be played in the beginning. Then take a input of user's moves that many times and let them know each time if they won, it's a tie or they lost.
+# Task
+
+We want you to make a rock-paper-scissors game where it is the player vs the computer. The computer’s answer will be randomly generated, while the program will ask the user for their input. Take an input of number of games to be played in the beginning. Then take a input of user's moves that many times and let them know each time if they won, it's a tie or they lost.
+
+Bonus: Create random Usernames for each execution for User and Computer
