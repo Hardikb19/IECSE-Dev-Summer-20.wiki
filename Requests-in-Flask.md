@@ -5,7 +5,7 @@
 Simply put, the **GET** method is used to retrieve information from the given server whereas a **POST** request is used to send data to the server. \
 We have been dealing with simple GET requests up till now. But for our future mobile app to change dynamically we would like to interact with the server using a combination of GET & POST requests, whatever the situation demands.
 
-A simple example would be if wanted to take user feedback, we would need to transfer feedback data to the server. We would used a POST request to transfer the form data to the server.
+A simple example would be if wanted to take user feedback, we would need to transfer feedback data to the server. We would use a POST request to transfer the form data to the server.
 
 ## POST requests in Flask
 
@@ -69,7 +69,7 @@ The following example shows how to use JSON to store information related to book
 }
 ```
 Since the JSON format is text only, it can easily be sent to and from a server, and used as a data format by any programming language.
-JavaScript has a built in function to convert a string, written in JSON format, into native JavaScript objects:
+JavaScript has a built-in function to convert a string, written in JSON format, into native JavaScript objects:
 JSON.parse()
 So, if you receive data from a server, in JSON format, you can use it like any other JavaScript object.
 
@@ -115,7 +115,7 @@ We can test it using Postman,
 To respond in json format we use the Response object, along with [HTTP Status Codes](https://www.tutorialspoint.com/http/http_status_codes.htm)
 
 ```python
-from flask import Flask, request , Response # Import Flask
+from flask import Flask, request, Response # Import Flask
 
 app = Flask(__name__) # Initialize Flask App
 
@@ -141,7 +141,7 @@ we get,
 
 ## Debug
 
-The additional parameter **debug** is used to start the app in debugger mode. Among many things, in the Debugger Mode you would not need to restart the app everytime you make some changes. You are welcome to explore more about the Flask Debugger if you're interested.
+The additional parameter **debug** is used to start the app in debugger mode. Among many things, in the Debugger Mode you would not need to restart the app every time you make some changes. You are welcome to explore more about the Flask Debugger if you're interested.
 
 **Additional Links**
 * [Flask HTTP Methods](https://www.tutorialspoint.com/flask/flask_http_methods.htm)
