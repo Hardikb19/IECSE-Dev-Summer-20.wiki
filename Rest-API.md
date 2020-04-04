@@ -6,18 +6,25 @@ There are some protocols that need to be followed while making **REST API's** -
 
 Each operation uses its own HTTP method:
 
-  ` GET - getting the information`
-   `POST - creation`
-   `PUT - update (modification)`
-   `DELETE - removal`
+```
+
+GET - getting the information
+POST - creation
+PUT - update (modification)
+DELETE - removal
+
+```
 
 All these methods (operations) are generally called [CRUD.](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete). 
 
 All resources in REST are entities. They can be independent like:
 
-`GET /members - get all members`
-`GET /member/123 - get a particular member with id = 123`
+```
 
+GET /members - get all members
+GET /member/123 - get a particular member with id = 123
+
+```
 Information is transferred using some light-weight representation of the data like **XML** or **JSON**.
 
 The most important of this design is the [Client-Server](https://www.geeksforgeeks.org/client-server-model/) model, where we separate the user interface from the backend.
