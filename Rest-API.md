@@ -15,7 +15,7 @@ DELETE - removal
 
 ```
 
-All these methods (operations) are generally called [CRUD.](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete). 
+All these methods (operations) are generally called [CRUD.](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
 
 All resources in REST are entities. They can be independent like:
 
