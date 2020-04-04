@@ -3,6 +3,6 @@
 * [Task 0](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Task-0)
 ## Flask
 * [REST API](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Rest-API)
-* [Requests in flask](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Requests-in-Flask)
 * [Flask](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Flask)
+* [Requests in flask](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Requests-in-Flask)
 * [Task 1]()
