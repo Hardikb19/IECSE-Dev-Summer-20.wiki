@@ -24,6 +24,9 @@ if __name__ == '__main__':
     app.run()
 ```
 
+You can check the above program hosted on this url \
+https://dahardik.pythonanywhere.com/check
+
 This will take handle both GET and POST request, to get desired response your request body should be in this format
 ```javascript
 
