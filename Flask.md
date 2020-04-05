@@ -18,6 +18,11 @@ app.run(host='0.0.0.0', port=5000) # Runs the application on localhost at port 5
 
 Now if you run this python script and go to `localhost:5000/` in your browser you can see the above text that we return from our function.
 
+To run this script 
+```
+python3 app.py
+```
+
 Decorators are very powerful and useful tool in Python since it allows programmers to modify the behaviour of function or class. Decorators allow us to wrap another function in order to extend the behaviour of the wrapped function, without permanently modifying it.
 
 `@app.route('/')`
