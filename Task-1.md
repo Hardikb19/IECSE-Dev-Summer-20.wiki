@@ -2,26 +2,55 @@ For this task we want all of you to be prepared with the resources provided and 
 
 Here is an example code for you
 ```python
-from flask import Flask, request, jsonify
+from flask import Flask, request , Response, jsonify
 
 app = Flask(__name__)
 
+data = {
+    "chakshu" : {
+        "email" : "chakshusaraswat@gmail.com",
+        "contact": 9934127828
+    },
+    "jeet" : {
+        "email":"jeetsmehta13@gmail.com",
+        "contact" : 7990644046
+    },
+    "nitigya" : {
+        "email" : "kapoornitigya@gmail.com",
+        "contact" : 9999259584
+    },
+    "hardik" : {
+        "email" : "hardikbharunt@gmail.com",
+        "contact": 8777089724
+    }
+}
+
 @app.route('/check',methods=['POST','GET'])
 def test():
-    req_body = request.get_json()#holds the request body
+    content = request.get_json()#holds the request body
     if(request.method == 'POST'): #checks if its a POST request
-        if("name" in req_body["data"]): #if proper data is sent, you give this as response for POST request
-            return jsonify({
-                 "you said":req_body["data"]
-                })
-        else:
-            return 'Send Data Correctly' #handles if data is missing
-    elif(request.method == 'GET'): # Checks if it is a GET request
-        return '<html><head><title>Get Request</title></head><body><h1>I got a GET Request</h1><p>'+reqg+'</p></body></html>' 
-#returns an HTML doc to render
+        if "name" in content:
+            try:
+                name = content["name"]
+                if name in data:
+                    ret = {}
+                    ret["name"] = name
+                    ret["email"] = data[name]["email"]
+                    ret["success"] = True
+                    return Response( json.dumps(ret) , status = 200 , mimetype='application/json')
+                else:
+                    return Response( "{\"success\":\"false\"}" , status = 200 , mimetype='application/json' )
+            except:
+                return Response( "{\"success\":\"false\"}" , status = 200 , mimetype='application/json' )
+        return Response( "{\"success\":\"false\"}" , status = 200 , mimetype='application/json' )
+    elif(request.method == 'GET'): # Checks if it is a get request
+        return '<html><head><title>Get Request</title></head><body><h1>I got a GET Request</h1></body></html>' 
+#returns an html doc to render
+
+
 
 if __name__ == '__main__':
-    app.run()
+    app.run(debug=True)
 ```
 
 You can check the above program hosted on this url \
@@ -32,7 +61,7 @@ This will take handle both GET and POST request, to get desired response your re
 
 
 {
-  "data":"my name is ...." //Gives you proper response
+  "name":"hardik" //Gives you desired response
 }
 //request body like this
 {
@@ -42,7 +71,7 @@ This will take handle both GET and POST request, to get desired response your re
 {
   "abc":"xyz"
 }
-//Will not give you correct response for a POST request
+//Will give you {success:fail} for a POST request
 
 
 ```
