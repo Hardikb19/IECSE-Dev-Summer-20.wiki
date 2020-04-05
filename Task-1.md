@@ -76,4 +76,13 @@ This will take handle both GET and POST request, to get desired response your re
 
 ```
 
+### Task
+
+Make a route:
+- /all : which handles POST request and returns name, email, contact and 3 other details, anything of your choice about the user
+- /name : which handles POST request and returns name, email of about the user
+- /email : - which handles POST request and returns email of the user
+
+for all routes, request body should only take name and handle exceptions properly.
+
 > Send the url and routes for the program you host on the discord server for your mentors to test
