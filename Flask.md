@@ -34,4 +34,4 @@ def helloIndex():
     return 'Hello World from a different route!'
 ```
 
-Here the routes are `('/hello')` and it is mapped to a function that is `def helloIndex():`
+Here the route is `('/hello')` and it is mapped to a function that is `def helloIndex():`
