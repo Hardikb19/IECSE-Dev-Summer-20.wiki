@@ -1,5 +1,3 @@
-# Task 1
-
 For this task we want all of you to be prepared with the resources provided and create a program on python using flask and host it in PythonAnywhere. Your program should handle POST and GET requests.
 
 Here is an example code for you
