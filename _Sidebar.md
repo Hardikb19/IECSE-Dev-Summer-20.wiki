@@ -6,3 +6,7 @@
 * [Flask](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Flask)
 * [Requests in flask](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Requests-in-Flask)
 * [Task 1](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Task-1)
+## Database
+* [NoSQL](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/NoSQL)
+* [PyMongo](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/PyMongo)
+* [Task 2](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Task-2)
