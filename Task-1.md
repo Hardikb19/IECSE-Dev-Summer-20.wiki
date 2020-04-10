@@ -3,6 +3,7 @@ For this task we want all of you to be prepared with the resources provided and 
 Here is an example code for you
 ```python
 from flask import Flask, request , Response, jsonify
+import json
 
 app = Flask(__name__)
 
