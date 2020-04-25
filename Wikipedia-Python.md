@@ -12,7 +12,7 @@ Here is a sample code which tells you what 'apple' is described as on wikipedia.
 import wikipedia
 result = ''
 try:
-   result = wikipedia.Wikipedia(title='apple').summary
+   result = wikipedia.WikipediaPage(title='apple').summary
 except:
    result = ''
 print(result)
