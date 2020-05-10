@@ -1,3 +1,4 @@
 Time to put your APIs to work! In this task we are going to use the previously created Wikipedia API to help users fetch data about the topics they are interested in. Fear not, if you have not been able to create the API before, you can simply use dahardik.pythonanywhere.com/wiki/<keyword> (replace <keyword> with your search term. If you need to search multiple keywords such as "hello world", you can replace <keyword> by Hello%20World). You will need to understand the concepts of HTTP Requests and Navigation to complete this task. Once again, feel free to be creative and make your app as amazing as you want.    
 
-![](https://raw.githubusercontent.com/Hardikb19/IECSE-Dev-Summer-20/master/ezgif-3-0a1df4402279.gif?token=AKNGZXWK7Z6V5QXU7WOHEUS6YFF4A)
+
+<img src="https://raw.githubusercontent.com/Hardikb19/IECSE-Dev-Summer-20/master/ezgif-3-0a1df4402279.gif?token=AKNGZXWK7Z6V5QXU7WOHEUS6YFF4A" height="450" width="215">
