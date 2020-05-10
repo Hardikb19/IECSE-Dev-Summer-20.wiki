@@ -15,3 +15,4 @@
 * [Task 3](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Final-Task)
 ## Fetching Data
 * [Dio](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Dio)
+* [Task 5](https://github.com/Hardikb19/IECSE-Dev-Summer-20/wiki/Task-5)
