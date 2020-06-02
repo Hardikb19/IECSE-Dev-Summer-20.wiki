@@ -20,6 +20,6 @@ We want you to explore your creativity, use your imagination, don't limit yourse
 - Create multiple user options i.e. if multiple user exist, their search history should be separate.
 
 ## Submission
-- Create your own repository, keep it public, upload your solution there
+- Create your own repository, name it **YourLens**, keep it public, upload your solution there
 - On [Summer Dev Repository](https://github.com/Hardikb19/IECSE-Dev-Summer-20), create a readme file on your branch, describing the features and possible bugs in your app, and add the link to your repository.
 - Push this readme file along with the **release** apk for your app, on your branch.
